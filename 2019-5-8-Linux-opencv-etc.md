@@ -13,6 +13,7 @@
 ### some questions
 >
 1. Why does bash say No such file or directory when the file is on the path
-A: You need to type hash -r to rebuild the shell's command hash table.  It still "remembers" having found cmake in
+
+>A: You need to type `hash -r` to rebuild the shell's command hash table.  It still "remembers" having found cmake in
 /usr/bin, so it just goes there, rather than searching through the search path again.Or you could start a new shell.
 Or logout and login again, or reboot
